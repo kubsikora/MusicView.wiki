@@ -24,7 +24,7 @@ python -m venv .venv
 | `--file utwór.mp3` | tryb pliku (do testów bez kabla) |
 | `--delay 3` | opóźnienie w sekundach (domyślnie z `settings.json`, 2 s) |
 | `--cable "nazwa"` | nazwa wejścia kabla (domyślnie `CABLE Output` / `BlackHole` / `musicview`) |
-| `--out "Słuchawki"` | fragment nazwy wyjścia, na które ma grać opóźniony dźwięk |
+| `--out "Słuchawki"` | fragment nazwy wyjścia, na które ma grać opóźniony dźwięk (ma pierwszeństwo przed wyborem z menu) |
 | `--gain 0.5` | głośność odtwarzania |
 | `--list` | lista urządzeń audio |
 
